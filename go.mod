@@ -4,10 +4,10 @@ go 1.26.11
 
 require (
 	github.com/99designs/keyring v1.2.2
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/peterbourgon/ff/v3 v3.4.0
-	golang.org/x/sys v0.47.0
-	golang.org/x/term v0.45.0
+	golang.org/x/sys v0.50.0
+	golang.org/x/term v0.48.0
 )
 
 require (
