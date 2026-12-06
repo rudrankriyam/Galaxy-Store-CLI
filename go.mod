@@ -1,6 +1,6 @@
 module github.com/rudrankriyam/Galaxy-Store-CLI
 
-go 1.25.12
+go 1.26.11
 
 require (
 	github.com/99designs/keyring v1.2.2
